@@ -1,0 +1,8 @@
+{
+  "appId": "com.fiestatogo.app",
+  "appName": "FIESTA Togo",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
